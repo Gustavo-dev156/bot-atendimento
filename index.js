@@ -32,7 +32,7 @@ async function enviar(para, texto) {
     },
     body: JSON.stringify({
       messaging_product: "whatsapp",
-      to: para,
+      to: para.replace(/^55(\d{2})([6-9]\d{7})$/, "55$19$2"),
       type: "text",
       text: { body: texto },
     }),
