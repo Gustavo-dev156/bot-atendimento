@@ -37,7 +37,7 @@ async function enviar(para, texto) {
       text: { body: texto },
     }),
   });
-  if (!r.ok) console.error("Erro ao enviar:", r.status, await r.text());
+    if (!r.ok) console.error("Erro ao enviar para", para.replace(/^55(\d{2})([6-9]\d{7})$/, "55$19$2"), r.status, await r.text());
 }
 
 http
