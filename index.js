@@ -68,7 +68,7 @@ http
     req.setEncoding("utf8");
     req.on("data", (parte) => (corpo += parte));
     req.on("end", async () => {
-      console.log("Chegou algo no webhook");
+      console.log("Chegou algo no webhook", corpo);
       res.writeHead(200).end();
       try {
         const msg = JSON.parse(corpo).entry?.[0]?.changes?.[0]?.value?.messages?.[0];
